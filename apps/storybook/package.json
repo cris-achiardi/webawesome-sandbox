@@ -12,9 +12,9 @@
     "@ws/tokens": "*"
   },
   "devDependencies": {
-    "@storybook/web-components-vite": "^10.4.6",
+    "@storybook/web-components-vite": "^10.6.2",
     "lit": "^3.2.1",
-    "storybook": "^10.4.6",
-    "vite": "^6.0.5"
+    "storybook": "^10.6.2",
+    "vite": "^6.4.6"
   }
 }
