@@ -17,5 +17,10 @@
     "dev:vue": "npm run dev -w @ws/vue-sandbox",
     "dev:angular": "npm start -w @ws/angular-sandbox",
     "dev:storybook": "npm run storybook -w @ws/storybook"
+  },
+  "overrides": {
+    "@angular/build": {
+      "vite": "7.3.8"
+    }
   }
 }
